@@ -1321,6 +1321,7 @@ img { max-width: 100%; display: block; }
 
   .project-card {
     min-width: 300px;
+    max-width: min(100%, 400px);
   }
 
   .carousel-arrow {
